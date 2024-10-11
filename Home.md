@@ -4,4 +4,4 @@
 
 |Метод|Описание|
 |-----|--------|
-|test |Тест API|
+|[test](https://github.com/kolomna-trams/api/wiki/test) |Тест API|
