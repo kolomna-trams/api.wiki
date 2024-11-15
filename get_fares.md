@@ -26,7 +26,7 @@ GET https://kolomna-trams.ru/api/get_fares?
 ### Пример запроса
 
 ```
-GET https://kolomna-trams.ru/api/test?key=my_key&date=06.03.2022&payment_type=bank_card
+GET https://kolomna-trams.ru/api/get_fares?key=my_key&date=06.03.2022&payment_type=bank_card
 // Получить тарифы оплаты банковской картой на 6 марта 2022 г.
 ```
 
