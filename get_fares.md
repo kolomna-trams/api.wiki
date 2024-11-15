@@ -5,7 +5,11 @@
 Получить тарифы (стоимость и способы оплаты) проезда на трамвае.
 
 ```
-GET https://kolomna-trams.ru/api/get_fares?key={key}&date={date}&type={type}&passenger_type={passenger_type}
+GET https://kolomna-trams.ru/api/get_fares?
+    key={API-ключ}
+  & date={дата}
+  & payment_type={способ оплаты}
+  & passenger_type={тип пассажиров}
 ```
 
 ### Параметры запроса
@@ -14,8 +18,8 @@ GET https://kolomna-trams.ru/api/get_fares?key={key}&date={date}&type={type}&pas
 |--------|:----------------------------------------------------------------|
 | `key`  |**Ваш API-ключ**<br>Параметр может быть опущен                   |
 | `date`  |**Дата**<br>Дата, на которую необходимо получить тарифы, в формате ДД.ММ.ГГГГ<br>Если параметр опущен, будут показаны актуальные тарифы|
-| `payment_type`  |**Способ оплаты**<br>Если параметр опущен, возвращаются тарифы для всех способов оплаты<br>Доступные способы: `bank_card` `strelka_card` `troika_card` `student_strelka_card` `yellow_strelka_card` `cash`|
-| `passenger_type`  |**Тип пассажиров**<br>Если параметр опущен, возвращаются тарифы для всех типов пассажиров<br>Доступные типы: `all` `student` `schoolchild`|
+| `payment_type`  |**Способ оплаты**<br>Если параметр опущен, возвращаются тарифы для всех способов оплаты<br>Доступные способы: `bank_card` `strelka_card` `troika_card` `student_strelka_card` `yellow_strelka_card` `e_card` `cash`|
+| `passenger_type`  |**Тип пассажиров**<br>Если параметр опущен, возвращаются тарифы для всех типов пассажиров<br>Доступные типы: `all` `student` `schoolchild` `military_pensioners` `pensioners` `child_upto7`|
 
 ### Пример запроса
 
