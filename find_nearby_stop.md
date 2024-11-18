@@ -42,7 +42,7 @@ GET https://kolomna-trams.ru/api/find_nearby_stop?key=my_key&lat=55.087171&lon=3
           "name": "Завод \"Тепловозостроитель\"",
           "coordinates": [55.086196, 38.795183]
         },
-      "distance": "211" // расстояние в метрах от точки до остановки
+      "distance": 211 // расстояние в метрах от точки до остановки
 }
 
 ```
