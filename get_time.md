@@ -31,9 +31,9 @@ GET https://kolomna-trams.ru/api/get_time?key=my_key
       "year": 2025,
       "month": 11, // 01: январь, 12: декабрь
       "date": 30,
-      "hour": 13,
-      "minute": 42,
-      "seconds": 15,
+      "hour": 13, // 00-23
+      "minute": 42, // 00-59
+      "second": 15, // 00-59
     }
 }
 
