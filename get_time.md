@@ -29,11 +29,11 @@ GET https://kolomna-trams.ru/api/get_time?key=my_key
   "result":
     {
       "year": 2025,
-      "month": 11, // 01: январь, 12: декабрь
+      "month": 11, // 1: январь, 12: декабрь
       "date": 30,
-      "hour": 13, // 00-23
-      "minute": 42, // 00-59
-      "second": 15, // 00-59
+      "hour": 13, // 0-23
+      "minute": 42, // 0-59
+      "second": 15, // 0-59
     }
 }
 
