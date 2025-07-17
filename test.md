@@ -53,3 +53,5 @@ GET https://kolomna-trams.ru/api/test?key=my_key&lang=en
       }
 }
 ```
+
+Также API может возвращать [общие ошибки](https://github.com/kolomna-trams/api/wiki/Общие-ошибки).
