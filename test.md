@@ -49,7 +49,8 @@ GET https://kolomna-trams.ru/api/test?key=my_key&lang=en
     "ok": "false",
     "error":
       {
-        "message": "Unknown language"
+        "message": "Unknown language",
+        "code": 117
       }
 }
 ```
